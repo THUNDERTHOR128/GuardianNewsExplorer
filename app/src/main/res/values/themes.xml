@@ -1,0 +1,1 @@
+<resources><style name="Theme.GuardianNews" parent="Theme.MaterialComponents.DayNight.NoActionBar"><item name="colorPrimary">#142D50</item><item name="colorPrimaryVariant">#102440</item><item name="colorSecondary">#007D78</item><item name="android:statusBarColor">#102440</item><item name="android:windowLightStatusBar">false</item></style></resources>
